@@ -15,6 +15,17 @@ This project involves:
 
 ---
 
+## 🏛️ Data Architecture
+![Data Architecture](docs/01_warehouse_architecture.png)
+
+## 🔄 ETL Pipeline
+![ETL Pipeline](docs/02_etl_pipeline.png)
+
+## ⭐ Data Model
+![Data Model](docs/03_data_model.png)
+
+---
+
 ## 🎯 Project Requirements
 
 ### Building the Data Warehouse (Data Engineering)
